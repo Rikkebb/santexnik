@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сантехник Иван — Услуги сантехника в Питере</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f7f7f7;
+        }
+        header {
+            background: linear-gradient(135deg, #0077b6, #023e8a);
+            color: white;
+            text-align: center;
+            padding: 40px 10px;
+        }
+        header h1 {
+            margin: 10px 0 0;
+            font-size: 32px;
+        }
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .logo img {
+            width: 40px;
+            margin-right: 10px;
+        }
+        nav {
+            background: #023e8a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            position: relative;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        /* Бургер */
+        .burger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            position: absolute;
+            right: 15px;
+        }
+        .burger span {
+            height: 3px;
+            width: 25px;
+            background: white;
+            margin: 4px 0;
+            transition: 0.4s;
+        }
+        /* Мобильное меню */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            nav a {
+                display: none;
+                padding: 10px 20px;
+                width: 100%;
+                border-top: 1px solid rgba(255,255,255,0.2);
+            }
+            nav.active a {
+                display: block;
+                background: #023e8a;
+            }
+            .burger {
+                display: flex;
+            }
+        }
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #0077b6;
+        }
+        .services ul {
+            list-style: none;
+            padding: 0;
+        }
+        .services li {
+            padding: 10px;
+            background: #e6f2ff;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #023e8a;
+            color: white;
+            margin-top: 20px;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        .contact-form button {
+            background: #0077b6;
+            color: white;
+            border: none;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        .contact-form button:hover {
+            background: #023e8a;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Plumbing_icon.svg/1024px-Plumbing_icon.svg.png" alt="Логотип">
+        Сантехник Иван
+    </div>
+    <h1>Надёжный мастер в Санкт-Петербурге</h1>
+    <p>15 лет опыта — быстро, честно, с гарантией</p>
+</header>
+
+<nav id="navbar">
+    <a href="#about">Обо мне</a>
+    <a href="#services">Услуги</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contacts">Контакты</a>
+    <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<section id="about">
+    <h2>Обо мне</h2>
+    <p>Здравствуйте! Меня зовут Иван, я частный сантехник с 15-летним опытом работы. Быстро, аккуратно и по честным ценам выполню установку и ремонт сантехники в Санкт-Петербурге.</p>
+</section>
+
+<section id="services" class="services">
+    <h2>Услуги и цены</h2>
+    <ul>
+        <li>Установка унитаза — от 1500 ₽</li>
+        <li>Ремонт смесителя — от 800 ₽</li>
+        <li>Замена труб — от 2000 ₽</li>
+        <li>Аварийный вызов — от 1000 ₽</li>
+    </ul>
+</section>
+
+<section id="reviews">
+    <h2>Отзывы клиентов</h2>
+    <p>"Всё сделал быстро и качественно, спасибо!" — Анна, СПб</p>
+    <p>"Выручил ночью, рекомендую!" — Сергей, СПб</p>
+</section>
+
+<section id="contacts">
+    <h2>Контакты</h2>
+    <p>Телефон: <a href="tel:+79991234567">+7 999 123-45-67</a></p>
+    <p>WhatsApp: <a href="https://wa.me/79991234567" target="_blank">Написать</a></p>
+    <p>Email: santehnik-ivan@example.com</p>
+
+    <div class="contact-form">
+        <h3>Оставить заявку</h3>
+        <form action="mailto:santehnik-ivan@example.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Ваше имя" required>
+            <input type="tel" name="phone" placeholder="Телефон" required>
+            <textarea name="message" placeholder="Опишите проблему" rows="4" required></textarea>
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Сантехник Иван — Все права защищены</p>
+</footer>
+
+<script>
+    const burger = document.getElementById('burger');
+    const navbar = document.getElementById('navbar');
+    burger.addEventListener('click', () => {
+        navbar.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>
